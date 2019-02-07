@@ -1,6 +1,6 @@
 # Front End
 * React.js
-* Redux *
+* Redux*
 * Some charting library*
 
 # Back End
@@ -12,4 +12,7 @@
 * MongoDB
 
 # Cloud Service
-* AWS
+* AWS*
+  * CodeDeploy
+  * EC2 Instances
+* Heroku*
