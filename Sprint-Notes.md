@@ -1,7 +1,8 @@
 # Sprint 1
 * API testing, play around with Twitter API.
 * Obtaining API permissions from: LinkedIn, Instagram, Facebook.
-* Created preliminary mongo objects
+* Created preliminary mongo schemas
+* Created proof of concept for twitter api using Node js
 
 # Sprint 0
 * Inception.
