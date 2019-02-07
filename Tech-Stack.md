@@ -16,3 +16,8 @@
   * CodeDeploy
   * EC2 Instances
 * Heroku*
+* Docker
+* Jenkins
+
+### NOTE
+All listed technologies with asterisks beside it means it is tentative. We are still deciding on which technologies will be beneficial to us.
