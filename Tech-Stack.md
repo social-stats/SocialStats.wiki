@@ -17,7 +17,7 @@
   * EC2 Instances
 * Heroku*
 
-#DevOps
+# DevOps
 * Docker
 * Jenkins
 
