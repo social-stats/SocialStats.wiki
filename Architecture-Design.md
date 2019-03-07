@@ -1,4 +1,4 @@
 ### User Onboarding </br>
 
 
-![](https://imgur.com/a/sLeZ99l)
+![](https://i.imgur.com/H6p3ZHS.png)
