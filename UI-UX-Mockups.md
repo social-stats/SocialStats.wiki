@@ -1,4 +1,4 @@
-[Mockup link](https://www.figma.com/proto/B0e5Uz5mGzCUpSdnNvuOC04d/Main-Flow?node-id=26%3A1304&scaling=contain)
+[Mockup link](https://www.figma.com/proto/B0e5Uz5mGzCUpSdnNvuOC04d/Main-Flow?node-id=1%3A2&scaling=contain)
 
 ### General Dashboard </br>
 
